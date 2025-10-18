@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "985446602107",
+    "project_id": "qaidaapp",
+    "storage_bucket": "qaidaapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985446602107:android:12b06864111ea9015c19de",
+        "android_client_info": {
+          "package_name": "com.example.qaida"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmm0WV1FIgSM-7zx4g9hirKrA8NKuEBKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
